@@ -1,4 +1,4 @@
-namespace Example.DataModel
+namespace Example.Core.Models
 {
   public enum StoredProcedureOperationType
   {

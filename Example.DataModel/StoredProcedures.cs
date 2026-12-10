@@ -1,3 +1,6 @@
+using Example.Core.Attributes;
+using Example.Core.Models;
+
 namespace Example.DataModel
 {
   public static class StoredProcedures
